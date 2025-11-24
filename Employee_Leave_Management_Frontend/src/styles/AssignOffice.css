@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.assign-office-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #e7f3ec; /* light mint-green background */
+  min-height: 100vh;
+  width: 100vw;
+  color: #333;
+}
+
+.assign-office-card {
+  background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.assign-office-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #50597a, #5a6385);
+}
+
+.assign-office-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #2d5f4e;
+}
+
+.form-section input {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2a2a40;
+  color: #fff;
+}
+
+.form-section input::placeholder {
+  color: #ccc;
+}
+
+.form-section button {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #4cad85; /* soft green */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(76, 173, 133, 0.2);
+}
+
+.form-section button:hover {
+  background-color: #3e936e;
+  transform: translateY(-2px);
+}
+
+.offices-section {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.offices-section h3 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #2d5f4e; 
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background-color: #f9fefb;
+} 
+
+thead {
+  background-color: #4cad85;
+  color: white;
+} 
+
+th {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+} 
+
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  color: #333;
+}  
+
+tbody tr {
+  background-color: #f1f8f4; /* Single consistent row color */
+} 
+
+tbody tr:hover {
+  background-color: #f1f8f4; /* No change on hover */
+} 
+
+  
+/* Unassigned Employees Section */
+.unassigned-employees-section {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.unassigned-employees-section h3 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #2d5f4e;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background-color: #f9fefb;
+}
+
+thead {
+  background-color: #4cad85;
+  color: white;
+}
+
+th {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  color: #333;
+}
+
+tbody tr {
+  background-color: #f1f8f4; /* Single consistent row color */
+}
+
+tbody tr:hover {
+  background-color: #f1f8f4; /* No change on hover */
+}

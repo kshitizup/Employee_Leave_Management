@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.manage-policies-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #e7f3ec; /* light mint-green background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.manage-policies {
+  max-width: 600px;
+  width: 100%;
+  padding: 40px 30px;
+  background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.manage-policies:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #7bc9c9, #5a6385); /* brighter on hover */
+}
+
+.manage-policies h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2d5f4e;
+  font-size: 2rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.form-section input {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f8f5;
+  color: #333;
+}
+
+.form-section input::placeholder {
+  color: #999;
+}
+
+.form-section button {
+  padding: 12px;
+  background-color: #4cad85; /* soft green */
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(76, 173, 133, 0.2);
+}
+
+.form-section button:hover {
+  background-color: #3e936e;
+  transform: translateY(-2px);
+}
+
+.policy-list {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.policy-list h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #2d5f4e;
+}
+
+.policy-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.policy-list li {
+  background-color: #f0f8f5;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.policy-list button {
+  background-color: #e57373; /* soft red */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.policy-list button:hover {
+  background-color: #c62828;
+}

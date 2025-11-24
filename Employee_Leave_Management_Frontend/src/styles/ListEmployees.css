@@ -1,0 +1,70 @@
+/* styles/ListEmployee.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .employee-list-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #e7f3ec; /* light mint-green background */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  .employee-list-card {
+    background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    /* max-width: 500px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  
+  .employee-list-card:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, #7bc9c9, #5a6385); /* hover effect */
+  }
+  
+  .employee-list-card h2 {
+    margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #2d5f4e;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f0f0f0;
+  }
+  
+  th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  th {
+    background-color: #2e2e45;
+    color: #ffffff;
+    text-align: left;
+  }
+  
+  /* tr:nth-child(even) {
+    background-color: #393956;
+  } */
+  

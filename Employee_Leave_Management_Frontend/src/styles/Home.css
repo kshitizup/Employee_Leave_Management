@@ -1,0 +1,62 @@
+/* Home.css */
+
+.home-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #e7f3ec; /* light mint-green background */
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.home-container {
+  background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+  padding: 48px 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.home-container:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #f2fef8, #cde9de);
+}
+
+.home-container h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2d5f4e;
+  margin-bottom: 32px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.home-button {
+  background: #4cad85; /* soft green */
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 4px 12px rgba(76, 173, 133, 0.2);
+  cursor: pointer;
+}
+
+.home-button:hover {
+  background: #3e936e;
+  transform: translateY(-2px);
+}

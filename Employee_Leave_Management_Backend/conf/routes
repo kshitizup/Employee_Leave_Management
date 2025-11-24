@@ -1,0 +1,51 @@
+# Static assets
+#GET     /assets/*file               controllers.Assets.versioned(path="/public", file: Asset)
+# Auth APIS
+GET     /                          controllers.AuthController.home
+GET     /api/auth/home             controllers.AuthController.home
+POST    /users/signup         controllers.AuthController.signUp
+POST    /users/login          controllers.AuthController.login
+POST    /users/resetPassword  controllers.AuthController.resetPassword()
+
+
+# AdminController Routes
+
+# Office Management
+POST    /admin/offices                   controllers.AdminController.createOffice()
+GET     /admin/offices                   controllers.AdminController.getAllOffices()
+DELETE  /admin/offices/:id              controllers.AdminController.deleteOffice(id: Long)
+
+# Leave Policy Management
+POST    /admin/leavepolicies           controllers.AdminController.createLeavePolicy()
+GET     /admin/leavepolicies           controllers.AdminController.getAllLeavePolicies()
+DELETE  /admin/leavepolicies/:id       controllers.AdminController.deleteLeavePolicy(id: Long)
+
+# Employee Management
+POST    /admin/employees                controllers.AdminController.createEmployee()
+GET     /admin/employees                controllers.AdminController.getAllEmployees()
+DELETE  /admin/employees/:id            controllers.AdminController.deleteEmployee(id: Long)
+PUT     /admin/assignoffice        controllers.AdminController.assignEmployeeToOffice(employeeId: Long, officeId: Long)
+PUT     /admin/assignmanager       controllers.AdminController.assignManager(employeeId: Long, managerId: Long)
+
+
+# EmployeeController Routes
+GET     /employee/profile/:id            controllers.EmployeeController.viewProfile(id: Long)
+GET     /employee/leavebalances/:employeeId      controllers.EmployeeController.viewLeaveBalances(employeeId: Long)
+GET     /employee/assignments/:employeeId        controllers.EmployeeController.viewAssignments(employeeId: Long)
+GET     /employee/leavetypes/:employeeId       controllers.EmployeeController.viewLeaveTypes(employeeId: Long)
+GET     /employee/leave-options/:employeeId     controllers.EmployeeController.viewLeaveOptions(employeeId: Long)
+
+# Leave Request Controller Routes
+# Apply for leave (POST)
+POST    /leave/apply                            controllers.LeaveRequestController.applyForLeave()
+# Get status of a leave request by ID (GET)
+GET     /leave/status/:employeeId      controllers.LeaveRequestController.viewLeaveRequests(employeeId: Long)
+
+
+# View all pending leave requests from reportees of a manager
+GET     /manager/:managerId/pending                   controllers.ManagerController.viewPendingRequests(managerId: Long)
+# Approve or reject a leave request with an optional comment
+POST    /manager/leave/:requestId/decision            controllers.ManagerController.decideOnRequest(requestId: Long)
+# View handled (approved/rejected) leave requests from reportees
+GET     /manager/:managerId/history                   controllers.ManagerController.viewHandledRequests(managerId: Long)
+

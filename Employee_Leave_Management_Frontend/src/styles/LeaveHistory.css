@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e7f3ec; /* light mint-green background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+.leave-history-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+  }
+  
+  .leave-history-card {
+    background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  
+  .leave-history-card:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #f2fef8, #cde9de);
+  }
+  
+  .leave-history-card h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2d5f4e;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+  }
+  
+  .leave-history-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    background-color: #f9fffc; /* Uniform background for full table including tbody */
+  }
+  
+  .leave-history-table thead {
+    background-color: #a3d9c6;
+    color: #1c4739;
+  }
+  
+  .leave-history-table th,
+  .leave-history-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #cceee2;
+    font-size: 0.95rem;
+  }
+  
+  .leave-history-table tbody tr {
+    background-color: #f9fffc; /* Uniform single color for all rows */
+  }
+  
+  .leave-history-table td {
+    color: #2d5f4e;
+  }
+  

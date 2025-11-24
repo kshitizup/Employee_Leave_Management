@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.employee-dashboard {
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #e7f3ec; /* light mint-green background */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.employee-dashboard .employee-card {
+  background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.employee-dashboard .employee-card:hover {
+  transform: translateY(-5px);
+    background: linear-gradient(135deg, #7bc9c9, #5a6385); /* brighter on hover */
+}
+
+.employee-dashboard .employee-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #2d5f4e;
+}
+
+.employee-dashboard .dashboard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.employee-dashboard .dashboard-section button {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #4cad85; /* soft green */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(76, 173, 133, 0.2);
+}
+
+.employee-dashboard .dashboard-section button:hover {
+  background-color: #3e936e;
+  transform: translateY(-2px);
+}
+.employee-dashboard.logout-button {
+  margin-top: 20px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.employee-dashboard .logout-button:hover {
+  background-color: #c0392b;
+}

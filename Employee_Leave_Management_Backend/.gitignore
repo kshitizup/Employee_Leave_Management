@@ -1,0 +1,20 @@
+# Play Framework build output
+target/
+dist/
+
+# Logs
+logs/
+*.log
+
+# IDE files
+.idea/
+*.iml
+
+# Temporary files
+tmp/
+*.class
+
+# Confidential config file
+conf/application.conf
+project/lib
+project/target

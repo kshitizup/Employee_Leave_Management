@@ -1,0 +1,108 @@
+/* ViewPendingRequests.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pending-requests {
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #e7f3ec; /* light mint-green background */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.pending-requests-card {
+  background: linear-gradient(135deg, #ffffff, #d3ede3); /* soft white-teal gradient */
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.pending-requests-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #7bc9c9, #5a6385);
+}
+
+.pending-requests h2 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  color: #2d5f4e;
+  text-align: center;
+}
+
+.request-card {
+  background-color: #e3eaeb;
+  color: #1c2b2d;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 15px 20px;
+  align-items: start;
+}
+
+.request-card p {
+  margin: 0;
+  grid-column: span 2;
+}
+
+.request-card label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+.request-card select,
+.request-card textarea {
+  margin-top: 5px;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.request-card textarea {
+  min-height: 80px;
+}
+
+.request-card button {
+  grid-column: span 2;
+  justify-self: center;
+  padding: 10px 20px;
+  background-color: #00acc1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.request-card button:hover {
+  background-color: #008b9a;
+}
+
+.pending-requests p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #16572b;
+}
